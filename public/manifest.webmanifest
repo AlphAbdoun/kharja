@@ -1,0 +1,11 @@
+{
+  "name": "Kharja",
+  "short_name": "Kharja",
+  "description": "Dépenses partagées et remboursements, hors ligne.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf6f0",
+  "theme_color": "#1f1a17",
+  "lang": "fr",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
